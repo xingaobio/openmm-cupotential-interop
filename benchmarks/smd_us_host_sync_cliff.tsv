@@ -1,0 +1,6 @@
+gpu_model	n_atoms	timestep_fs	protocol_mode	param_update_stride_steps	getstate_log_stride_steps	openmm_8p4_cuda_ns_day	cupotential_0p3p5_ns_day	cupo_retention_vs_ceiling_pct	cupo_vs_native_speedup
+NVIDIA_RTX_A4000_16GB	169053	4.0	US_static_CustomCentroidBondForce	0	500	99.18	233.98	100.0	2.359
+NVIDIA_RTX_A4000_16GB	169053	4.0	SMD_frequent_host_setParameter	100	500	97.60	133.50	57.1	1.368
+NVIDIA_Tesla_T4_16GB	169053	4.0	US_ceiling_no_host_log	0	0	49.50	94.52	100.0	1.909
+NVIDIA_Tesla_T4_16GB	169053	4.0	US_1ps_host_log	0	250	45.67	90.04	95.3	1.971
+NVIDIA_Tesla_T4_16GB	169053	4.0	SMD_1ps_setParameter_2ps_log	250	500	46.06	84.58	89.5	1.836

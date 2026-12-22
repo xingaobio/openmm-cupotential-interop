@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          miniforge-version: latest
+          activate-environment: test
+          python-version: "3.12"
+          channels: conda-forge
+      - name: Install dependencies and package
+        shell: bash -el {0}
+        run: |
+          mamba install -y openmm parmed rdkit mdtraj numpy pytest
+          pip install --no-deps -e .
+      - name: Run reproducer and guardrail suite
+        shell: bash -el {0}
+        run: pytest -v

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these diagnostics, benchmarks, or interoperability utilities, please cite this repository."
+title: "openmm-cupotential-interop: Cross-Architecture Verification, ABI Diagnostics, and Interoperability Guardrails for OpenMM, NVIDIA cuPotential, ParmEd, and OpenFE"
+type: software
+authors:
+  - alias: "xingaobio"
+    name: "xingaobio"
+license: MIT
+repository-code: "https://github.com/xingaobio/openmm-cupotential-interop"
+version: 0.1.0
+date-released: "2026-12-22"
+keywords:
+  - OpenMM
+  - cuPotential
+  - ParmEd
+  - OpenFE
+  - molecular-dynamics
+  - free-energy-perturbation
+  - reproducibility

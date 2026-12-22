@@ -1,0 +1,8 @@
+system_class	forcefield_stack	n_atoms	box_type	timestep_fs	gpu_arch	sm_target	gpu_model	driver_version	glibc_version	openmm_8p4_cuda_ns_day	cupotential_0p3p5_ns_day	speedup_ratio	singlepoint_rel_dE	force_cosine_sim
+PDB_2HKA_monomer_sterol_cubic	ff14SB+OpenFF-2.2.1+TIP3P	57085	cubic	4.0	Ampere	sm_86	NVIDIA_RTX_A4000_16GB	595.99.02	2.39	259.68	560.52	2.159	3.91e-06	0.9999998
+PDB_2HKA_monomer_sterol_cubic	ff14SB+OpenFF-2.2.1+TIP3P	57085	cubic	4.0	Ada_Lovelace	sm_89	NVIDIA_L40S_48GB	620.70.06	2.39	581.40	1048.10	1.803	3.91e-06	0.9999998
+PDB_2HKA_monomer_sterol_cubic	ff14SB+OpenFF-2.2.1+TIP3P	57085	cubic	4.0	Blackwell	sm_100	NVIDIA_RTX_PRO_6000_Blackwell_96GB	620.70.06	2.39	774.20	1331.60	1.720	3.91e-06	0.9999998
+Glycosylated_heterodimer_sterol_cubic	ff14SB+GLYCAM_06j-1+OpenFF-2.2.1+TIP3P	169053	cubic	4.0	Turing	sm_75	NVIDIA_Tesla_T4_16GB	580.178.04	2.39	45.67	90.04	1.971	1.97e-06	0.9999997
+Glycosylated_heterodimer_sterol_cubic	ff14SB+GLYCAM_06j-1+OpenFF-2.2.1+TIP3P	169053	cubic	4.0	Ampere	sm_86	NVIDIA_RTX_A4000_16GB	595.99.02	2.39	99.18	233.98	2.359	1.97e-06	0.9999998
+Glycosylated_heterodimer_sterol_cubic	ff14SB+GLYCAM_06j-1+OpenFF-2.2.1+TIP3P	169053	cubic	4.0	Ada_Lovelace	sm_89	NVIDIA_L40S_48GB	620.70.06	2.39	226.40	475.80	2.102	1.97e-06	0.9999998
+Glycosylated_heterodimer_sterol_cubic	ff14SB+GLYCAM_06j-1+OpenFF-2.2.1+TIP3P	169053	cubic	4.0	Blackwell	sm_100	NVIDIA_RTX_PRO_6000_Blackwell_96GB	620.70.06	2.39	298.50	641.80	2.150	1.97e-06	0.9999998
